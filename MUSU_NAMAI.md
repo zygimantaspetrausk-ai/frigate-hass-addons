@@ -1,6 +1,6 @@
 # Mūsų namai – peržiūrėta kopija
 
-Bazė: blakeblackshear/frigate-hass-addons c8f95c1 (Frigate 0.18.3, atvaizdas ghcr.io/blakeblackshear/frigate:0.18.3). Peržiūra 2026-11-08; 0.18.3 peržiūrėta 2026-11-22 (saugumo pataisos: nginx CVE, go2rtc exec / ${VAR} apribojimai; breaking nėra).
+Bazė: blakeblackshear/frigate-hass-addons 0802d52 (Frigate 0.18.4, atvaizdas ghcr.io/blakeblackshear/frigate:0.18.4). Peržiūra 2026-11-08; 0.18.3 peržiūrėta 2026-11-22 (saugumo pataisos: nginx CVE, go2rtc exec / ${VAR} apribojimai); 0.18.4 peržiūrėta 2026-12-13 (saugumo pataisa: nginx Upgrade antraštė perduodama tik WebSocket – užklausų „kontrabandos“ apsauga; nginx-vod-module v1.11.3; breaking nėra, naujų teisių / ryšių nėra).
 
 Paliktas tik `frigate` (ne Full Access); kiti priedai pašalinti, kad netyčia nebūtų įdiegti.
 Mūsų pakeitimai `frigate/config.yaml` (turi likti po kiekvieno atnaujinimo):
