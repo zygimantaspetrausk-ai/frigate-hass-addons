@@ -7,6 +7,7 @@ Mūsų pakeitimai `frigate/config.yaml` (turi likti po kiekvieno atnaujinimo):
 - `panel_admin: true` – Frigate skydelis tik administratoriui (originale – visiems, su pilnu valdymu);
 - išimta `homeassistant_api`, `hassio_api` (priedui HA valdyti nereikia);
 - išimta `homeassistant_config:rw`, `ssl` (konfigūracija – /addon_configs/…_frigate/config.yml);
+- `addon_config:rw` → `app_config:rw` (2026-12-14, ZYG-214: Supervisor naujas pavadinimas, tas pats katalogas)
 - išimta `privileged: PERFMON` (tik GPU % statistika);
 - įrenginiai – tik Intel GPU (`/dev/dri/renderD128`, `card0`), `usb: false`;
 - išimta `go2rtc_allow_arbitrary_exec` (komandų vykdymas per kameros nustatymus).
